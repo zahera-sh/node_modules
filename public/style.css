@@ -22,8 +22,42 @@ div {
     padding: 20px;
     width: 300px;
     height: auto;
+    text-align: center;
+    box-shadow: 5px 5px 10px #605151;
 }
 
+h1,
 h2 {
-    color: brown;
+    color: #a52a2a;
+    margin: 5px;
+}
+
+p,
+li {
+    color: #590404;
+}
+
+li {
+    text-align: left;
+}
+
+.bold-text,
+li::marker {
+    font-weight: bold;
+}
+
+a {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 15px;
+    background: #c59e6b;
+    color: #590404;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+a:hover {
+    transform: translateY(-3px);
 }
